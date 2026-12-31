@@ -269,8 +269,6 @@ geojson-editor/
 ├── .github/
 │   └── workflows/
 │       ├── main.yml            # CI build + tests on all branches
-│       ├── release.yml         # Manual release workflow
-│       ├── tag.yml             # Publish to npm on tag
 │       └── deploy-demo.yml     # Deploy demo to GitHub Pages
 ├── package.json                # Package configuration
 ├── tsconfig.json               # TypeScript configuration
